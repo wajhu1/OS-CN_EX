@@ -1,0 +1,28 @@
+# C/C++ build artifacts
+**/*.o
+**/*.out
+/GDB_Study/hello_demo
+/OS_Study/Week_01/cout_vs_write
+/OS_Study/Week_01/exec_demo
+/OS_Study/Week_01/inntrusive_task_list
+/OS_Study/Week_01/mini_shell
+/OS_Study/Week_01/orphan_demo
+/OS_Study/Week_01/operations_demo
+/OS_Study/Week_01/pipe_demo
+/OS_Study/Week_01/pipeline_demo
+/OS_Study/Week_01/process_basic
+/OS_Study/Week_01/redirect_demo
+/OS_Study/Week_01/relation_one_to_one
+/OS_Study/Week_01/task_hash_table
+/OS_Study/Week_01/zombie_demo
+/OS_Study/Week_02/exception_demo
+/OS_Study/Week_02/observer_demo
+
+# Captures and generated experiment output
+/Computer_Networks/*.pcap
+/OS_Study/Week_01/stderr.txt
+/OS_Study/Week_01/stdout.txt
+/OS_Study/Week_01/redirect_test.txt
+/OS_Study/Week_01/out_file.txt
+/OS_Study/Week_01/trace.txt
+/OS_Study/Week_01/mini_shell_trace.txt
